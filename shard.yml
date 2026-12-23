@@ -1,0 +1,10 @@
+name: ara3935
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Retirement Horizon Planner — financial planner for retirement & pensions with adjustable goals, deadlines and priorities (ARA 3935, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3935:
+    main: src/main.cr
